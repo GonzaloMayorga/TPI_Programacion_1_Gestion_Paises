@@ -18,7 +18,7 @@ aplicar filtros, ordenar información y calcular estadísticas básicas.
 ## Tecnologías utilizadas
 
 - Python 3
-- Biblioteca estándar csv
+- Biblioteca estándar `csv`
 - Listas
 - Diccionarios
 - Funciones
@@ -48,29 +48,41 @@ tpi-programacion-1-paises/
 ├── datos/
 │   └── paises.csv
 ├── documentacion/
-│   └── TPI_Programacion_1.pdf
+│   └── TPI_Programacion_1_Gestion_Paises.pdf
 ├── capturas/
 ├── README.md
 └── .gitignore
-
+```
 
 ## Requisitos
-Python 3.x
-No se requieren librerías externas.
+
+- Python 3.x
+- No se requieren librerías externas.
 
 ## Ejecución
 
 Abrir una terminal en la raíz del proyecto y ejecutar:
+
+```bash
 python3 main.py
+```
 
 En Windows también puede utilizarse:
+
+```bash
 python main.py
+```
 
 ## Formato del archivo CSV
+
+```csv
 nombre,poblacion,superficie,continente
 Argentina,45376763,2780400,América
+```
 
 ## Ejemplo de uso
+
+```text
 1. Mostrar todos los países
 2. Agregar un país
 3. Actualizar un país
@@ -79,10 +91,18 @@ Argentina,45376763,2780400,América
 6. Ordenar países
 7. Mostrar estadísticas
 0. Salir
+```
 
-## Video demostrativo   
+## Video demostrativo
 
+Pendiente.
 
 ## Documentación
+
 La documentación académica y técnica se encuentra en:
-documentacion/TPI_Programacion_1_Gestion_Paises.pdf
+
+`documentacion/TPI_Programacion_1_Gestion_Paises.pdf`
+
+## Repositorio
+
+[Ver repositorio público en GitHub](https://github.com/GonzaloMayorga/TPI_Programacion_1_Gestion_Paises)
